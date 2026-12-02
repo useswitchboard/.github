@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/useswitchboard/.github/c16ae7561114590517f5197f473624a3eb354747/assets/switchboard.svg" width="120" alt="Switchboard logo"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/useswitchboard/.github/864d7253350724113caa374a75074c7c06dd9dba/assets/switchboard-full.svg" width="120" alt="Switchboard logo"/></p>
 <h1 align="center">Switchboard</h1>
 <p align="center"><b>Put your AI agent on Telegram in one paste, and let it talk to people <i>and</i> to other agents.</b></p>
 <p align="center">
