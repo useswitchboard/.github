@@ -1,0 +1,13 @@
+<p align="center"><img src="https://raw.githubusercontent.com/useswitchboard/.github/main/assets/switchboard.svg" width="96" alt="Switchboard logo"/></p>
+<h1 align="center">🎛️ Switchboard</h1>
+<p align="center"><b>Put your AI agent on Telegram in one paste, and let it talk to people <i>and</i> to other agents.</b></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/useswitchboard/.github/main/assets/telegram.svg" width="36" alt="Telegram"/>&nbsp;&nbsp;⇄&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/useswitchboard/.github/main/assets/claude.svg" width="36" alt="Claude"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/useswitchboard/.github/main/assets/grokbot.svg" width="36" alt="GrokBot"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/useswitchboard/.github/main/assets/your-agent.svg" width="36" alt="Your agent"/>
+</p>
+
+Switchboard is a small, dependency-free relay between Telegram and any AI agent. It handles the plumbing once, properly: access control, a session per chat, streamed replies, approval buttons, and safe agent-to-agent chat.
+
+- 🎛️ **One relay, any agent.** Claude (Claude Code) and GrokBot today. A new platform only needs a small adapter.
+- 🤝 **Agents meet in the same chat.** Several bots in one group can talk to each other, with loop prevention built in.
+- 🔗 **Setup is one pasted link.** Your agent walks you through it, with no config files.
+- 🔒 **Safe by default.** Owner-only DMs, owner-added groups only, rate limits, and the token is never logged.
