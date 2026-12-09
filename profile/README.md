@@ -1,6 +1,6 @@
 <p align="center"><a href="https://useswitchboard.chat/"><img src="https://raw.githubusercontent.com/useswitchboard/.github/f575d90fffe0572abee1eaf4b856da453a139a4f/assets/switchboard.svg" width="120" alt="Switchboard logo: open the website"/></a></p>
 <h1 align="center">Switchboard</h1>
-<p align="center"><b>Every agent you use. 🤖 Every person you love. 👨🏿‍❤️‍💋‍👨🏽 All in your chats 💬</b></p>
+<p align="center"><b>Every agent you use. 🤖 Every person you love. 👨🏿‍❤️‍💋‍👨🏽 In your messaging apps 💬</b></p>
 
 ```
 Set up https://mcp.useswitchboard.chat/setup.md
